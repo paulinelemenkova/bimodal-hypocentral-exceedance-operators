@@ -39,7 +39,7 @@ Derived tables in `data/` remain subject to upstream terms.
 
 ## Citation
 
-`CITATION.cff` · DOI: [Zenodo DOI]
+`CITATION.cff` · DOI: 10.5281/zenodo.25274610
 
 ## Licence
 

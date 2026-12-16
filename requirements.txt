@@ -1,0 +1,7 @@
+openquake.engine==3.26.2
+numpy
+scipy
+pandas
+h5py
+rasterio
+matplotlib

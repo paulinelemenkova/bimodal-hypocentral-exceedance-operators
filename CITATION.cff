@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Bimodal hypocentral exceedance operators"
+type: software
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+authors:
+  - family-names: Lemenkova
+    given-names: Polina
+    orcid: "https://orcid.org/0000-0002-5759-1089"
+    email: lemenkova@itu.edu.tr
+    affiliation: "Istanbul Technical University; Saint-Petersburg State University"
+repository-code: "https://github.com/paulinelemenkova/bimodal-hypocentral-exceedance-operators"
+keywords:
+  - engineering seismology
+  - ground-motion modelling
+  - intermediate-depth seismicity
+  - exceedance statistics
+  - computational geophysics

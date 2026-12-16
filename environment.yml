@@ -1,0 +1,10 @@
+name: bheo
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - gmt=6.6
+  - gdal
+  - ghostscript
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/*
+!data/hypocentres.csv
+!data/gcmt.csv
+!data/mc_periods.csv
+!data/slab_*.grd
+!data/vs30_nodes.xyz
+!data/alarm.p1.1.5.cpt
